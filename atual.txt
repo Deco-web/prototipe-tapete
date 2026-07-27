@@ -1,0 +1,724 @@
+<html><head>
+	<link rel="shortcut icon" href="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/images/icon/new_logo_tap_x16.png">
+	
+    <link rel="apple-touch-icon-precomposed" href="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/images/logo/site_logo_nova_tap.png">
+	
+	<link rel="icon" type="image/x-icon" href="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/images/icon/site_logo_nova_tap_icon.ico">
+	
+	
+        
+    <meta charset="utf-8">
+    <!--[if IE]><meta http-equiv='X-UA-Compatible' content='IE=edge,chrome=1'><![endif]-->
+    <title>Tapetes São Carlos – Empresa especializada na produção de tapetes e carpetes, há mais de 70 anos no mercado.</title>
+
+    <meta name="author" content="Tiago Colucci">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+    <meta property="og:title" content="Tapetes São Carlos – Empresa especializada na produção de tapetes e carpetes, há mais de 70 anos no mercado.">
+    <meta property="og:description" content="Tapetes São Carlos – Empresa especializada na produção de tapetes e carpetes, há mais de 70 anos no mercado.">
+    <meta name="description" content="Tapetes São Carlos – Empresa especializada na produção de tapetes e carpetes, há mais de 70 anos no mercado.">
+    <meta name="keywords" content="tapates, carpetes, tapetes são carlos, são carlos, moda, arquitetura, design de interiores, decoração">
+    <meta property="og:type" content="website">
+
+    <!-- Google Tag Manager -->
+    <script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/destination?id=AW-806526297&amp;cx=c&amp;gtm=4e67m0"></script><script src="https://connect.facebook.net/signals/config/806526297?v=2.9.363&amp;r=stable&amp;domain=www.tapetessaocarlos.com.br&amp;hme=de91ab0f62915af60750e9ff269a9938d70054f827732c0fc5f10a02500a436d&amp;ex_m=108%2C210%2C160%2C22%2C73%2C74%2C151%2C69%2C68%2C11%2C169%2C93%2C16%2C143%2C131%2C39%2C76%2C81%2C139%2C165%2C171%2C26%2C27%2C28%2C30%2C48%2C152%2C78%2C116%2C18%2C20%2C44%2C40%2C42%2C41%2C86%2C95%2C99%2C114%2C150%2C153%2C46%2C115%2C24%2C21%2C123%2C70%2C36%2C155%2C154%2C156%2C147%2C145%2C25%2C35%2C59%2C113%2C167%2C71%2C17%2C158%2C118%2C84%2C67%2C19%2C88%2C89%2C120%2C87%2C141%2C140%2C144%2C100%2C166%2C34%2C49%2C117%2C47%2C8%2C4%2C5%2C7%2C6%2C3%2C94%2C105%2C172%2C177%2C224%2C75%2C237%2C236%2C235%2C23%2C33%2C55%2C107%2C61%2C10%2C64%2C101%2C102%2C103%2C109%2C134%2C31%2C29%2C136%2C137%2C138%2C133%2C132%2C161%2C77%2C164%2C162%2C163%2C50%2C60%2C127%2C15%2C168%2C45%2C282%2C283%2C281%2C296%2C312%2C217%2C206%2C62%2C207%2C205%2C315%2C306%2C52%2C218%2C111%2C135%2C83%2C125%2C54%2C124%2C130%2C129%2C58%2C65%2C63%2C157%2C79%2C80%2C119%2C37%2C32%2C53%2C56%2C104%2C170%2C1%2C128%2C14%2C126%2C12%2C2%2C57%2C96%2C66%2C122%2C92%2C91%2C173%2C174%2C97%2C98%2C9%2C106%2C51%2C148%2C90%2C82%2C72%2C121%2C110%2C43%2C149%2C0%2C85%2C142%2C146%2C159%2C38%2C112%2C13%2C175" async=""></script><script type="text/javascript" async="" src="https://connect.facebook.net/en_US/fbevents.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-XNR5Z59N08&amp;cx=c&amp;gtm=4e67m0"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-5R9WHL27"></script><script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5R9WHL27');</script>
+    <!-- End Google Tag Manager -->
+
+    <link rel="stylesheet" type="text/css" href="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/css/style.css?v=4">
+    <link rel="stylesheet" type="text/css" href="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/css/responsive.css">
+
+    <link rel="stylesheet" type="text/css" href="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/css/swiper-bundle.min.css">
+    <link rel="stylesheet" type="text/css" href="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/js/lightbox2/css/lightbox.min.css">
+
+    <!--<link rel="shortcut icon" href="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/images/logo/logo-tsc.png">
+    <link rel="apple-touch-icon-precomposed" href="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/images/logo/logo-tsc.png">
+-->
+	
+	
+	
+<style>
+
+
+
+.wrapper {
+  
+  display: none;
+}
+
+.wrapper a {
+  display: inline-block;
+  text-decoration: none;
+  padding: 15px;
+  background-color: #fff;
+  border-radius: 3px;
+  text-transform: uppercase;
+  color: #585858;
+  font-family: 'Roboto', sans-serif;
+}
+
+.modal {
+  visibility: hidden;
+  opacity: 0;
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(77, 77, 77, .7);
+  transition: all .4s;
+}
+
+.modal:target {
+  visibility: visible;
+  opacity: 1;
+}
+
+.modal__content {
+  border-radius: 4px;
+  position: relative;
+  /*width: 650px;*/
+  width: 350px;
+  max-width: 60%;
+  background: #fff;
+  padding: 1em 2em;
+}
+
+.modal__footer {
+  text-align: right;
+  a {
+    color: #585858;
+  }
+  i {
+    color: #d02d2c;
+  }
+}
+.modal__close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  color: #585858;
+  text-decoration: none;
+  font-size: 30px;
+}
+
+    </style><script type="text/javascript" async="" src="https://googleads.g.doubleclick.net/pagead/viewthroughconversion/806526297/?random=1785108555805&amp;cv=11&amp;fst=1785108555805&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;gtm=45be67m0v9165798882z89138624124za20gzb9138624124zd9138624124xea&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=115938466~115938469~118131809~118395334~118897920~118897930~119724321~119896803&amp;u_w=1536&amp;u_h=864&amp;url=https%3A%2F%2Fwww.tapetessaocarlos.com.br%2F%3Fsrsltid%3DAfmBOoqH3-yb6SZAbVK5ylJi9cDvZHhJMtoA1UUu3um5bWg1jQvaXr54&amp;rcb=2&amp;frm=0&amp;tiba=Tapetes%20S%C3%A3o%20Carlos%20%E2%80%93%20Empresa%20especializada%20na%20produ%C3%A7%C3%A3o%20de%20tapetes%20e%20carpetes%2C%20h%C3%A1%20mais%20de%2070%20anos%20no%20mercado.&amp;hn=www.googleadservices.com&amp;npa=0&amp;pscdl=noapi&amp;auid=39965866.1780010807&amp;_tu=CA&amp;ept=9&amp;rfmt=3&amp;fmt=4"></script></head>
+
+
+	
+	
+
+
+
+<body class="header-fixed counter-scroll">
+
+     <!-- preloader -->
+     
+    <!-- /preloader -->
+
+    <div id="wrapper" class="animsition">
+        <div id="page" class="clearfix">
+        <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5R9WHL27" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<link rel="icon" type="image/x-icon" href="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/images/icon/site_logo_nova_tap_icon.ico">
+
+
+<div id="site-header-wrap">
+            <!-- Header Wrap -->
+                <!-- <div id="top-bar">
+                    <div class="container">
+                        <div class="row">                          
+                            <div class="col-lg-12 col-md-12">
+                                <div class="inner ">
+                                    <div class="top-bar-left">
+                                        <span class="content-left"> Rua Miguel Giometti, 340 - São Carlos/SP.</span>
+                                        <span class="content-center link-style-2"><a href="mailto:sac@tapetessaocarlos.com.br"> sac@tapetessaocarlos.com.br </a></span>
+                                    </div>
+                                    <div class="top-bar-right ">
+                                        <div class="icon-top icon-header">
+                                            <a href="https://www.facebook.com/TapetesSaoCarlos/"><i class="fab fa-facebook-f"></i></a>
+                                            <a href="https://www.instagram.com/tapetessaocarlos/"><i class="fab fa-instagram"></i></a>
+                                            <a href="https://www.youtube.com/user/sctapetes"><i class="fab fa-youtube"></i></a>
+                                            <a href="https://www.linkedin.com/company/tapetes-s%C3%A3o-carlos/"><i class="fab fa-linkedin"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div> -->
+                <header id="site-header" class="header-style2">
+                    <div class="container">
+                        <div class="row">                          
+                            <div class="col-lg-3 col-sm-8">
+                                <div id="site-logo" class="clearfix logo-home2">
+                                    <div id="site-log-inner">
+                                        <a href="https://www.tapetessaocarlos.com.br" rel="home" class="main-logo">
+                                            <!-- <img src="https://www.tapetessaocarlos.com.br/wp-content/uploads/2024/08/4ce9f708-8784-4213-a3a7-2ce94a4aef35.png" alt="Tapetes São Carlos" width="126" data-retina="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/images/logo/logo-tsc@2x.png" data-width="126"> -->
+                                            <img src="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/images/logo/logo_favicon_google.png" alt="Tapetes São Carlos" width="126" data-retina="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/images/logo/logo-tsc@2x.png" data-width="126">
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- /.mobile-button -->
+                            <!-- /#site-logo -->
+                            <div class="col-lg-9 col-sm-3">
+                                <div class="mobile-button home2">
+                                    <span></span>
+                                </div>
+                                <div id="site-header-inner" class="style-2">
+                                    <div class="wrap-inner home2 clearfix">
+                                        <nav id="main-nav" class="main-nav ">
+                                            <ul id="menu-primary-menu" class="menu text-right">
+                                                <!-- <li class="menu-item">
+                                                    <a href="https://www.tapetessaocarlos.com.br">Home</a>
+                                                </li> -->
+                                                <li class="menu-item">
+                                                    <a href="https://www.tapetessaocarlos.com.br/empresa">Empresa</a>
+                                                </li>
+                                                <!-- <li class="menu-item">
+                                                    <a href="https://www.tapetessaocarlos.com.br/sugestoes-de-uso">Tapetes</a>
+                                                </li> -->
+                                              
+                                                <li class="menu-item menu-item-has-children">
+                                                    <a style="cursor: pointer;">Tapetes</a>
+                                                    <ul class="sub-menu" style="display: block;">
+                                                        <li class="menu-item" style="text-align: left;">
+                                                            <a href="https://www.tapetessaocarlos.com.br/colecoes/?p=basico">Básico</a>
+                                                        </li>
+                                                        <li class="menu-item" style="text-align: left;">
+                                                            <a href="https://www.tapetessaocarlos.com.br/colecoes/?p=bem-estar">Bem-estar</a>
+                                                        </li>
+                                                        <li class="menu-item" style="text-align: left;">
+                                                            <a href="https://www.tapetessaocarlos.com.br/colecoes/?p=casa">Casa</a>
+                                                        </li>
+                                                        <li class="menu-item" style="text-align: left;">
+                                                            <a href="https://www.tapetessaocarlos.com.br/colecoes/?p=corporativo">Corporativo</a>
+                                                        </li>
+                                                        <li class="menu-item" style="text-align: left;">
+                                                            <a href="https://www.tapetessaocarlos.com.br/colecoes/?p=design">Design</a>
+                                                        </li>
+                                                        <li class="menu-item" style="text-align: left;">
+                                                            <a href="https://www.tapetessaocarlos.com.br/colecoes/?p=design-signature">Design Signature</a>
+                                                        </li>
+                                                        <li class="menu-item" style="text-align: left;">
+                                                            <a href="https://www.tapetessaocarlos.com.br/colecoes/?p=eco">Eco</a>
+                                                        </li>
+                                                        <li class="menu-item" style="text-align: left;">
+                                                            <a href="https://www.tapetessaocarlos.com.br/colecoes/?p=outdoor">Outdoor</a>
+                                                        </li>
+                                                        <li class="menu-item" style="text-align: left;">
+                                                            <a href="https://www.tapetessaocarlos.com.br/colecoes/?p=personalizada">Personalizada</a>
+                                                        </li>
+                                                        
+                                                        <!-- <li class="menu-item" style="text-align: left;"><a href="https://www.tapetessaocarlos.com.br/colecoes">Coleções</a></li>
+                                                        <li class="menu-item" style="text-align: left;"><a href="https://www.tapetessaocarlos.com.br/sugestoes-de-uso">Escolha pelo ambiente</a></li>                                              -->
+                                                    </ul>
+                                                </li>
+                                                <li class="menu-item">
+                                                    <a href="https://www.tapetessaocarlos.com.br/carpetes">Carpetes</a>
+                                                </li>
+<!--                                                 <li class="menu-item">
+                                                    <a href="https://www.tapetessaocarlos.com.br/onde-comprar">Onde Comprar</a>
+                                                </li> -->
+												
+												<li class="menu-item menu-item-has-children">
+                                                    <a style="cursor: pointer;">Onde Comprar</a>
+                                                    <ul class="sub-menu" style="display: block;">
+                                                        <li class="menu-item" style="text-align: left;"><a href="https://www.tapetessaocarlos.com.br/onde-encontrar">Encontre uma loja perto de você</a></li>
+                                                        <li class="menu-item" style="text-align: left;"><a href="https://www.tapetessaocarlos.com.br/compre-online">Compre online</a></li>                                             
+                                                    </ul>
+                                                </li>
+												
+                                                <li class="menu-item">
+                                                    <a href="https://www.tapetessaocarlos.com.br/perguntas-frequentes">Informações</a>
+                                                </li>
+                                                <li class="menu-item">
+                                                    <!--<a href="https://www.tapetessaocarlos.com.br/lojistas">Portal do Lojista</a>-->
+													<a href="https://tsclb2b.tapetessaocarlos.com.br/b2b/view/index/index.php" target="_blank">Portal do Lojista</a>
+                                                </li>
+												<li class="menu-item">
+                                                    <a href="https://tsclmaximus.tapetessaocarlos.com.br/main.php" target="_blank">Portal do Representante</a>
+                                                </li>
+                                                <li class="menu-item">
+                                                    <a href="https://tapetessaocarlos.com.br/blog">Blog</a>
+                                                </li>
+                                                <li class="menu-item">
+                                                    <a href="https://www.tapetessaocarlos.com.br/contato">Contato</a>
+                                                </li>
+                                            </ul>
+                                        </nav>
+                                        <!-- /#main-nav -->
+                                    </div>
+                                    <!-- /.wrap-inner -->
+                                </div>
+                               
+                            </div>                          
+                        </div>
+                    </div>
+                    <!-- /#site-header-inner -->               
+                </header><div style="height: 0px; display: none;"></div>
+                <!-- /#site-header -->
+            </div>
+            <!-- #site-header-wrap -->
+            <!-- slider -->
+            <section class="slider home2">
+                <div class="container-fuild">
+                    <div class="swiper-container mainslider swiper-container-fade swiper-container-initialized swiper-container-horizontal swiper-container-pointer-events">                            
+                        <div class="swiper-wrapper" id="swiper-wrapper-d3ad5310efb6675bf" aria-live="off" style="transition-duration: 500ms;">
+                            
+
+                            <div class="swiper-slide swiper-slide-prev" style="width: 1536px; opacity: 0; transform: translate3d(0px, 0px, 0px); transition-duration: 500ms;" role="group" aria-label="1 / 2">
+                                <div class="flat-slider"><div class="overlay-slider"></div>
+
+                                    <div class="sld-img"><img src="https://www.tapetessaocarlos.com.br/wp-content/uploads/2026/06/institucional_opcao5.png" alt=""></div>
+                                    <!-- <div class="elip-header6">
+                                        <img src="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/images/mark-page/mark-header-7.png" alt="img">
+                                    </div> -->
+                                    <div class="content">
+                                        <!-- <div class="heading">
+                                            <h1>
+                                                &nbsp; <br>&nbsp;<br>                                            </h1>
+                                        </div>
+                                        <div class="button-slider">
+                                            <a href="" class="button btn-style3 btn-1"><span></span></a>
+                                        </div> -->
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- END SLIDE -->
+
+
+                            <div class="swiper-slide swiper-slide-active" style="width: 1536px; opacity: 1; transform: translate3d(-1536px, 0px, 0px); transition-duration: 500ms;" role="group" aria-label="2 / 2">
+                                <div class="flat-slider"><div class="overlay-slider"></div>
+
+                                    <div class="sld-img"><img src="https://www.tapetessaocarlos.com.br/wp-content/uploads/2026/02/Underconstrution.jpg" alt=""></div>
+                                    <!-- <div class="elip-header6">
+                                        <img src="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/images/mark-page/mark-header-7.png" alt="img">
+                                    </div> -->
+                                    <div class="content">
+                                        <!-- <div class="heading">
+                                            <h1>
+                                                underconstruction                                            </h1>
+                                        </div>
+                                        <div class="button-slider">
+                                            <a href="" class="button btn-style3 btn-1"><span></span></a>
+                                        </div> -->
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- END SLIDE -->
+
+                                                  
+                        </div>
+                    <span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span></div>
+                </div>
+                <div class="button-custom-slider">
+                    <div class="swiper-button-next button-slide-custom-next swiper-button-disabled" tabindex="-1" role="button" aria-label="Next slide" aria-controls="swiper-wrapper-70388fbfe38bd2210" aria-disabled="true"></div>
+                    <div class="swiper-button-prev button-slide-custom-prev" tabindex="0" role="button" aria-label="Previous slide" aria-controls="swiper-wrapper-70388fbfe38bd2210" aria-disabled="false"></div>
+                </div>
+
+            </section>
+
+            <!-- flat work -->
+            <section class="tf-space flat-work home2 bg-style" style="background-color: #222429!important;">
+                <div class="container-fuild">
+                    <div class="row">
+                        <div class="col-lg-12">
+                            <div class="work-heading wow fadeInDown" data-wow-delay="0ms" data-wow-duration="500ms" style="visibility: hidden; animation-duration: 500ms; animation-delay: 0ms; animation-name: none;">
+                                <div class="tf-sub-title">Produtos</div>
+                            <h2 class="tf-title text-color-1" style="color: #fff;">AS <span class="text-color-3 style-title">[NOVIDADES]</span> MAIS INCRÍVEIS</h2>
+                            </div>
+                        </div>
+                        <div class="col-lg-12">
+                            <div class="swiper-container work-slider carousel-2 swiper-container-initialized swiper-container-horizontal swiper-container-pointer-events">
+                                <div class="swiper-wrapper" style="transform: translate3d(0px, 0px, 0px);" id="swiper-wrapper-46ba43791cc65d6f" aria-live="off">
+
+
+        <div class="swiper-slide work-post wow fadeInUp swiper-slide-active" data-wow-delay="0ms" data-wow-duration="500ms" style="width: 265.6px; visibility: hidden; animation-duration: 500ms; animation-delay: 0ms; animation-name: none; margin-right: 31px;" role="group" aria-label="1 / 5">
+            <div class="media">
+                <a href="https://www.tapetessaocarlos.com.br/colecoes-detalhes/?p=colorfull" style="display: block; width: 100%;">
+                    <img src="https://www.tapetessaocarlos.com.br/wp-content/uploads/2026/02/Colorfull_1516_Indigo_200x250_Ambi-scaled.png" alt="images" style="max-height: 280px!important;" height="40">
+                </a>
+            </div>
+            <div class="content">
+                <div class="tags"><span>Colorfull</span></div>                                  
+                <h3><a href="https://www.tapetessaocarlos.com.br/colecoes-detalhes/?p=colorfull"></a></h3>
+            </div>
+        </div>
+        <div class="swiper-slide work-post wow fadeInUp swiper-slide-next" data-wow-delay="0ms" data-wow-duration="500ms" style="width: 265.6px; visibility: hidden; animation-duration: 500ms; animation-delay: 0ms; animation-name: none; margin-right: 31px;" role="group" aria-label="2 / 5">
+            <div class="media">
+                <a href="https://www.tapetessaocarlos.com.br/colecoes-detalhes/?p=trama" style="display: block; width: 100%;">
+                    <img src="https://www.tapetessaocarlos.com.br/wp-content/uploads/2026/02/Trama_0203_Amarelo-Mel_200x250_Ambii-scaled.png" alt="images" style="max-height: 280px!important;" height="40">
+                </a>
+            </div>
+            <div class="content">
+                <div class="tags"><span>Trama - Designer Pedro Franco</span></div>                                  
+                <h3><a href="https://www.tapetessaocarlos.com.br/colecoes-detalhes/?p=trama"></a></h3>
+            </div>
+        </div>
+        <div class="swiper-slide work-post wow fadeInUp" data-wow-delay="0ms" data-wow-duration="500ms" style="width: 265.6px; visibility: hidden; animation-duration: 500ms; animation-delay: 0ms; animation-name: none; margin-right: 31px;" role="group" aria-label="3 / 5">
+            <div class="media">
+                <a href="https://www.tapetessaocarlos.com.br/colecoes-detalhes/?p=rede" style="display: block; width: 100%;">
+                    <img src="https://www.tapetessaocarlos.com.br/wp-content/uploads/2026/02/Rede_0405_Mostarda-Queimada_Amb-copiar.jpg" alt="images" style="max-height: 280px!important;" height="40">
+                </a>
+            </div>
+            <div class="content">
+                <div class="tags"><span>Rede - Designer Pedro Franco</span></div>                                  
+                <h3><a href="https://www.tapetessaocarlos.com.br/colecoes-detalhes/?p=rede"></a></h3>
+            </div>
+        </div>
+        <div class="swiper-slide work-post wow fadeInUp" data-wow-delay="0ms" data-wow-duration="500ms" style="width: 265.6px; visibility: hidden; animation-duration: 500ms; animation-delay: 0ms; animation-name: none; margin-right: 31px;" role="group" aria-label="4 / 5">
+            <div class="media">
+                <a href="https://www.tapetessaocarlos.com.br/colecoes-detalhes/?p=artesania" style="display: block; width: 100%;">
+                    <img src="https://www.tapetessaocarlos.com.br/wp-content/uploads/2026/02/Artesania_1718__Jade_200x300_Amb.png" alt="images" style="max-height: 280px!important;" height="40">
+                </a>
+            </div>
+            <div class="content">
+                <div class="tags"><span>Artesania</span></div>                                  
+                <h3><a href="https://www.tapetessaocarlos.com.br/colecoes-detalhes/?p=artesania"></a></h3>
+            </div>
+        </div>
+        <div class="swiper-slide work-post wow fadeInUp" data-wow-delay="0ms" data-wow-duration="500ms" style="width: 265.6px; visibility: hidden; animation-duration: 500ms; animation-delay: 0ms; animation-name: none; margin-right: 31px;" role="group" aria-label="5 / 5">
+            <div class="media">
+                <a href="https://www.tapetessaocarlos.com.br/colecoes-detalhes/?p=dali" style="display: block; width: 100%;">
+                    <img src="https://www.tapetessaocarlos.com.br/wp-content/uploads/2025/08/Dali_1516_Marine_Amb2.jpg" alt="images" style="max-height: 280px!important;" height="40">
+                </a>
+            </div>
+            <div class="content">
+                <div class="tags"><span>Dali - Designer Pedro Franco</span></div>                                  
+                <h3><a href="https://www.tapetessaocarlos.com.br/colecoes-detalhes/?p=dali"></a></h3>
+            </div>
+        </div>
+                                    
+                                </div> 
+                                <div class="swiper-pagination swiper-pagination-clickable swiper-pagination-bullets"><span class="swiper-pagination-bullet swiper-pagination-bullet-active" tabindex="0" role="button" aria-label="Go to slide 1"></span></div>                                
+                            <span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span></div>                           
+                        </div>     
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- flat trusted -->
+            <section class="tf-space flat-trusted">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-7 col-md-7">
+                            <div class="media-box">
+                                <div class="media img-style">
+                                <!--<iframe width="100%" height="415" src="https://www.youtube.com/embed/ajpLk1E_g2s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>-->
+									<iframe width="100%" height="415" src="https://www.youtube.com/embed/DJDNbkMGtQo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe>
+                                </div>
+                                
+                            </div>
+                        </div>
+                        <div class="col-lg-5 col-md-5">
+                            <div class="trusted-heading">
+                                <div class="tf-sub-title">Pioneirismo desde sempre</div>
+                                <h2 class="tf-title">SOBRE A EMPRESA.</h2>
+                            </div>
+                            <!--<h3 class="text-color-3">A Tapetes São Carlos foi criada em 1951, pelo imigrante alemão, Otto Rösel. Desde então, a pequena tecelagem cresceu, modernizou-se e se transformou em uma empresa pioneira no setor.</h3>
+
+                            <p>Seja para o ambiente familiar, uma corporação, o setor de energia ou para a Indústria Automotiva, a Tapetes São Carlos busca desenvolver produtos duráveis e de qualidade insuperável. Um exemplo disso está na criação da tecnologia Roselan Fiber®, um processo que tinge por completo os fios e garante uma vida útil mais longa na cor dos tapetes.</p>-->
+							<h3 class="text-color-3">Há 74 anos, tecemos mais que fios. Tecemos histórias, vidas e sonhos.
+Somos tradição, mas sempre pulsamos com a vitalidade de quem carrega
+a alma jovem. </h3>
+
+                <p>Três gerações entrelaçadas em um único propósito:
+entregar o melhor que o mundo dos teares pode oferecer.
+Nossa trajetória é marcada por capítulos gloriosos, representados pelos
+logos que traduziram cada grande momento.
+Mas, em todos eles, um ponto em comum: a busca incansável pela
+excelência. Foi essa dedicação que nos fez a tecelagem mais antiga e
+grandiosa do Brasil. Não apenas pioneiros, mas visionários.
+2025. Um novo capítulo. Um novo logo. Uma nova São Carlos.
+E o verde que nos veste é mais que uma cor: é um manifesto.</p>
+                <br> 
+                
+
+                            <div class="read-more" style="margin-top: 50px;">
+                                <a href="https://www.tapetessaocarlos.com.br/empresa" class="readmore" style="text-decoration: underline;">SAIBA MAIS</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- flat testimonial -->
+            <section class="tf-space flat-work home2">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-12">
+                            <div class="work-heading wow fadeInDown" data-wow-delay="0ms" data-wow-duration="500ms" style="visibility: hidden; animation-duration: 500ms; animation-delay: 0ms; animation-name: none;">
+                                <!-- <div class="tf-sub-title">
+                                    <img src="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/images/logo/logo-confiance.png" width="380" alt="">
+                                </div>
+                                <h2 class="tf-title">Nova <span class="text-color-3 style-title">[Linha]</span> Especial</h2> -->
+                            </div>
+                        </div>
+                        <div class="col-lg-12">
+                            <div class="swiper-container testimonial-slider carousel-6 swiper-container-initialized swiper-container-horizontal swiper-container-pointer-events">
+                                <div class="swiper-wrapper" style="transform: translate3d(-4800px, 0px, 0px); transition-duration: 0ms;" id="swiper-wrapper-70388fbfe38bd2210" aria-live="off"><div class="swiper-slide testimonial-post swiper-slide-duplicate swiper-slide-next swiper-slide-duplicate-prev" data-swiper-slide-index="2" style="width: 1170px; margin-right: 30px;" role="group" aria-label="3 / 3">                                       
+                                        <div class="content" style="padding: 0; ">                                                                           
+                                            <img src="https://tiagocolucci.com/tsc/wp-content/uploads/2023/06/758A3235-scaled.jpg" height="100%" alt="" style="border-radius: 8px;">                                        
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide testimonial-post swiper-slide-duplicate-active" data-swiper-slide-index="0" style="width: 1170px; margin-right: 30px;" role="group" aria-label="1 / 3">                                       
+                                        <div class="content" style="padding: 0; ">                                                                           
+                                            <img src="https://tiagocolucci.com/tsc/wp-content/uploads/2023/06/758A3345-scaled.jpg" height="100%" alt="" style="border-radius: 8px;">                                        
+                                        </div>
+                                    </div>  
+                                    <!--    -->
+
+                                    <div class="swiper-slide testimonial-post" data-swiper-slide-index="1" style="width: 1170px; margin-right: 30px;" role="group" aria-label="2 / 3">                                       
+                                        <div class="content" style="padding: 0; ">                                                                           
+                                            <img src="https://tiagocolucci.com/tsc/wp-content/uploads/2023/06/758A5395-scaled.jpg" height="100%" alt="" style="border-radius: 8px;">                                        
+                                        </div>
+                                    </div>  
+                                    <!--    -->
+
+                                    <div class="swiper-slide testimonial-post swiper-slide-prev swiper-slide-duplicate-next" data-swiper-slide-index="2" style="width: 1170px; margin-right: 30px;" role="group" aria-label="3 / 3">                                       
+                                        <div class="content" style="padding: 0; ">                                                                           
+                                            <img src="https://tiagocolucci.com/tsc/wp-content/uploads/2023/06/758A3235-scaled.jpg" height="100%" alt="" style="border-radius: 8px;">                                        
+                                        </div>
+                                    </div>  
+                                    <!--    -->
+
+                                <div class="swiper-slide testimonial-post swiper-slide-duplicate swiper-slide-active" data-swiper-slide-index="0" style="width: 1170px; margin-right: 30px;" role="group" aria-label="1 / 3">                                       
+                                        <div class="content" style="padding: 0; ">                                                                           
+                                            <img src="https://tiagocolucci.com/tsc/wp-content/uploads/2023/06/758A3345-scaled.jpg" height="100%" alt="" style="border-radius: 8px;">                                        
+                                        </div>
+                                    </div></div>    
+                                <div class="swiper-pagination swiper-pagination-clickable swiper-pagination-bullets"><span class="swiper-pagination-bullet swiper-pagination-bullet-active" tabindex="0" role="button" aria-label="Go to slide 1"></span><span class="swiper-pagination-bullet" tabindex="0" role="button" aria-label="Go to slide 2"></span><span class="swiper-pagination-bullet" tabindex="0" role="button" aria-label="Go to slide 3"></span></div>                                        
+                            <span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span></div> 
+                            
+                            <!-- <div class="read-more" style="margin-top: 50px; text-align: center;">
+                                <a href="https://tapetessaocarlos.com.br/confiance/" target="_blank" class="button btn-style2 btn-2" >SAIBA MAIS</a>
+                            </div> -->
+                        </div>     
+                    </div>
+                </div>
+            </section>
+
+            <section class="tf-space flat-work home2">
+                <div class="container">
+                    <div class="row">
+                                <div class="spotlight-instagram-feed" data-feed-var="e9b79e82" data-analytics="0" data-instance="109">
+        </div>
+        <input type="hidden" id="sli__f__e9b79e82" data-json="{&quot;useCase&quot;:&quot;accounts&quot;,&quot;template&quot;:&quot;row&quot;,&quot;layout&quot;:&quot;grid&quot;,&quot;numColumns&quot;:{&quot;desktop&quot;:6,&quot;phone&quot;:3,&quot;tablet&quot;:5},&quot;highlightFreq&quot;:{&quot;desktop&quot;:7},&quot;sliderNumScrollPosts&quot;:{&quot;desktop&quot;:1},&quot;sliderInfinite&quot;:true,&quot;sliderLoop&quot;:false,&quot;sliderArrowPos&quot;:{&quot;desktop&quot;:&quot;inside&quot;},&quot;sliderArrowSize&quot;:{&quot;desktop&quot;:20},&quot;sliderArrowColor&quot;:{&quot;r&quot;:255,&quot;b&quot;:255,&quot;g&quot;:255,&quot;a&quot;:1},&quot;sliderArrowBgColor&quot;:{&quot;r&quot;:0,&quot;b&quot;:0,&quot;g&quot;:0,&quot;a&quot;:0.80000000000000004},&quot;sliderAutoScroll&quot;:false,&quot;sliderAutoInterval&quot;:3,&quot;postOrder&quot;:&quot;date_desc&quot;,&quot;numPosts&quot;:{&quot;desktop&quot;:6,&quot;phone&quot;:3,&quot;tablet&quot;:5},&quot;linkBehavior&quot;:{&quot;desktop&quot;:&quot;new_tab&quot;},&quot;feedWidth&quot;:{&quot;desktop&quot;:0},&quot;feedHeight&quot;:{&quot;desktop&quot;:0},&quot;feedPadding&quot;:{&quot;desktop&quot;:0,&quot;tablet&quot;:0,&quot;phone&quot;:0},&quot;imgPadding&quot;:{&quot;desktop&quot;:0,&quot;tablet&quot;:0,&quot;phone&quot;:0},&quot;textSize&quot;:{&quot;desktop&quot;:0,&quot;tablet&quot;:0,&quot;phone&quot;:0},&quot;bgColor&quot;:{&quot;r&quot;:255,&quot;g&quot;:255,&quot;b&quot;:255,&quot;a&quot;:1},&quot;hoverInfo&quot;:[&quot;insta_link&quot;,&quot;date&quot;],&quot;textColorHover&quot;:{&quot;r&quot;:255,&quot;g&quot;:255,&quot;b&quot;:255,&quot;a&quot;:1},&quot;bgColorHover&quot;:{&quot;r&quot;:0,&quot;g&quot;:0,&quot;b&quot;:0,&quot;a&quot;:0.5},&quot;showHeader&quot;:{&quot;desktop&quot;:false},&quot;headerInfo&quot;:{&quot;desktop&quot;:[&quot;profile_pic&quot;,&quot;bio&quot;]},&quot;headerAccount&quot;:null,&quot;headerStyle&quot;:{&quot;desktop&quot;:&quot;normal&quot;,&quot;phone&quot;:&quot;centered&quot;},&quot;headerTextSize&quot;:{&quot;desktop&quot;:0},&quot;headerPhotoSize&quot;:{&quot;desktop&quot;:50},&quot;headerTextColor&quot;:{&quot;r&quot;:0,&quot;g&quot;:0,&quot;b&quot;:0,&quot;a&quot;:1},&quot;headerBgColor&quot;:{&quot;r&quot;:255,&quot;g&quot;:255,&quot;b&quot;:255,&quot;a&quot;:1},&quot;headerPadding&quot;:{&quot;desktop&quot;:0},&quot;customProfilePic&quot;:&quot;&quot;,&quot;customBioText&quot;:&quot;&quot;,&quot;includeStories&quot;:false,&quot;storiesInterval&quot;:5,&quot;showCaptions&quot;:{&quot;desktop&quot;:false,&quot;tablet&quot;:false},&quot;captionMaxLength&quot;:{&quot;desktop&quot;:0},&quot;captionRemoveDots&quot;:false,&quot;captionSize&quot;:{&quot;desktop&quot;:0},&quot;captionColor&quot;:{&quot;r&quot;:0,&quot;g&quot;:0,&quot;b&quot;:0,&quot;a&quot;:1},&quot;showLikes&quot;:{&quot;desktop&quot;:false,&quot;tablet&quot;:false},&quot;showComments&quot;:{&quot;desktop&quot;:false,&quot;tablet&quot;:false},&quot;lcIconSize&quot;:{&quot;desktop&quot;:14},&quot;likesIconColor&quot;:{&quot;r&quot;:0,&quot;g&quot;:0,&quot;b&quot;:0,&quot;a&quot;:1},&quot;commentsIconColor&quot;:{&quot;r&quot;:0,&quot;g&quot;:0,&quot;b&quot;:0,&quot;a&quot;:1},&quot;lightboxShowSidebar&quot;:false,&quot;lightboxCtaStyle&quot;:&quot;link&quot;,&quot;lightboxCtaDesign&quot;:{&quot;text&quot;:{&quot;color&quot;:{&quot;r&quot;:0,&quot;g&quot;:0,&quot;b&quot;:0,&quot;a&quot;:1},&quot;align&quot;:&quot;center&quot;},&quot;bgColor&quot;:{&quot;r&quot;:230,&quot;g&quot;:230,&quot;b&quot;:230,&quot;a&quot;:1},&quot;border&quot;:{&quot;radius&quot;:3}},&quot;numLightboxComments&quot;:50,&quot;showLoadMoreBtn&quot;:{&quot;desktop&quot;:false},&quot;loadMoreBtnDesign&quot;:{&quot;text&quot;:{&quot;color&quot;:{&quot;r&quot;:255,&quot;g&quot;:255,&quot;b&quot;:255,&quot;a&quot;:1},&quot;align&quot;:&quot;center&quot;},&quot;border&quot;:{&quot;radius&quot;:3},&quot;bgColor&quot;:{&quot;r&quot;:0,&quot;g&quot;:149,&quot;b&quot;:246,&quot;a&quot;:1},&quot;margin&quot;:{&quot;top&quot;:0,&quot;bottom&quot;:0,&quot;left&quot;:0,&quot;right&quot;:0}},&quot;loadMoreBtnText&quot;:&quot;Load more&quot;,&quot;loadMoreBtnScroll&quot;:true,&quot;autoload&quot;:false,&quot;showFollowBtn&quot;:{&quot;desktop&quot;:false,&quot;phone&quot;:false},&quot;followBtnText&quot;:&quot;Follow on Instagram&quot;,&quot;followBtnDesign&quot;:{&quot;text&quot;:{&quot;color&quot;:{&quot;r&quot;:255,&quot;g&quot;:255,&quot;b&quot;:255,&quot;a&quot;:1},&quot;align&quot;:&quot;center&quot;},&quot;border&quot;:{&quot;radius&quot;:3},&quot;bgColor&quot;:{&quot;r&quot;:0,&quot;g&quot;:149,&quot;b&quot;:246,&quot;a&quot;:1},&quot;margin&quot;:{&quot;top&quot;:0,&quot;bottom&quot;:0,&quot;left&quot;:0,&quot;right&quot;:0}},&quot;followBtnLocation&quot;:{&quot;desktop&quot;:&quot;header&quot;,&quot;phone&quot;:&quot;bottom&quot;},&quot;alignFooterButtons&quot;:{&quot;desktop&quot;:false},&quot;customCss&quot;:&quot;\/* Enter your custom CSS below *\/\n\n&quot;,&quot;accounts&quot;:[3149],&quot;tagged&quot;:[],&quot;hashtags&quot;:[],&quot;mediaType&quot;:&quot;all&quot;,&quot;hashtagWhitelist&quot;:[],&quot;hashtagBlacklist&quot;:[],&quot;captionWhitelist&quot;:[],&quot;captionBlacklist&quot;:[],&quot;hashtagWhitelistSettings&quot;:true,&quot;hashtagBlacklistSettings&quot;:true,&quot;captionWhitelistSettings&quot;:true,&quot;captionBlacklistSettings&quot;:true,&quot;moderation&quot;:[],&quot;moderationMode&quot;:&quot;blacklist&quot;,&quot;promosVersion&quot;:2,&quot;promosEnabled&quot;:true,&quot;globalPromosEnabled&quot;:true,&quot;autoPromosEnabled&quot;:true,&quot;promoOverrides&quot;:[],&quot;feedPromo&quot;:{&quot;linkSource&quot;:{&quot;type&quot;:null},&quot;linkBehavior&quot;:{&quot;openNewTab&quot;:false,&quot;showPopupBox&quot;:false},&quot;linkText&quot;:&quot;&quot;},&quot;gaCampaignSource&quot;:&quot;&quot;,&quot;gaCampaignMedium&quot;:&quot;&quot;,&quot;gaCampaignName&quot;:&quot;&quot;}">
+        <input type="hidden" id="sli__a__e9b79e82" data-json="[{&quot;id&quot;:3149,&quot;type&quot;:&quot;PERSONAL&quot;,&quot;userId&quot;:&quot;6328392720618101&quot;,&quot;username&quot;:&quot;tapetessaocarlos&quot;,&quot;bio&quot;:&quot;&quot;,&quot;customBio&quot;:&quot;&quot;,&quot;profilePicUrl&quot;:&quot;&quot;,&quot;customProfilePicUrl&quot;:&quot;&quot;,&quot;mediaCount&quot;:&quot;1386&quot;,&quot;followersCount&quot;:&quot;0&quot;,&quot;usages&quot;:[]}]">
+        <input type="hidden" id="sli__m__e9b79e82" data-json="[]">
+                            </div>
+                </div>
+            </section>
+
+            
+
+        <section class="flat-brand" style="background-color: #222429; padding: 105px 0;">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-9 col-md-9">
+                <div class="service-heading wow fadeInDown" data-wow-delay="0ms" data-wow-duration="1500ms" style="visibility: hidden; animation-duration: 1500ms; animation-delay: 0ms; animation-name: none;">
+                    
+                    <h2 class="tf-title text-color-1">Conheça nossos <span class="text-color-3 style-title">[ catálogos e ebooks]</span></h2>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-3 blog-button"><a href="https://www.tapetessaocarlos.com.br/downloads/ " target="_blank" style="float: right;" class="button btn-style btn-1"><span> Saiba</span></a></div>
+        </div>
+    </div>
+</section>
+
+        <!-- flat blog -->
+<section class="tf-space flat-blog-grid home2">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="blog-heading wow fadeInDown" data-wow-delay="0ms" data-wow-duration="500ms" style="visibility: hidden; animation-duration: 500ms; animation-delay: 0ms; animation-name: none;">
+                    <div class="tf-sub-title">Hub de Conteúdo</div>
+                    <h2 class="tf-title">ACESSE NOSSOS <span class="text-color-3 style-title">[GUIAS]</span>, NOTÍCIAS E MAIS</h2>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-4">
+                <div class="grid-post">
+                    <div class="media" style="height: 300px; overflow: hidden;">
+                        <img src="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/images/blog.jpeg" alt="images">
+                        
+                    </div>
+                    <div class="content">
+                        
+                        <h3 class="title-item" style="padding-bottom: 0;"><a href="https://www.tapetessaocarlos.com.br/blog">NOSSO BLOG</a></h3>
+                        <p style="padding-bottom: 21px;">Encontre em nosso blog as informações que você busca! </p>
+                        <div class="read-more link-style-5">
+                            <a href="https://www.tapetessaocarlos.com.br/blog" class="readmore">Leia mais</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-4">
+                <div class="grid-post">
+                    <div class="media" style="height: 300px; overflow: hidden;">
+                        <img src="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/images/catalogo.jpeg" alt="images">
+                    </div>
+                    <div class="content">
+                        
+                        <h3 class="title-item" style="padding-bottom: 0;"><a href="https://www.tapetessaocarlos.com.br/downloads">GUIAS E CATÁLOGOS</a></h3>
+                        <p style="padding-bottom: 21px;">Faça download de nosso catálogo e guias! </p>
+                        <div class="read-more link-style-5">
+                            <a href="https://www.tapetessaocarlos.com.br/downloads" class="readmore">Saiba mais</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-4">
+                <div class="grid-post">
+                    <!--<div class="media" style="height: 300px; overflow: hidden;">
+                        <img src="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/images/youtube.jpeg" alt="images">
+                        
+                    </div>-->
+					<div class="" style="height: 300px; overflow: hidden;border-radius: 10px;">
+                        <!--<img src="assets/images/youtube.jpeg" alt="images">-->
+                        <iframe width="100%" height="415" src="https://www.youtube.com/embed/ajpLk1E_g2s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe>
+                        
+                    </div>
+                    <div class="content">
+                        
+                        <h3 class="title-item" style="padding-bottom: 0;"><a href=" https://www.youtube.com/@sctapetes" target="_blank">CANAL DO YOUTUBE</a></h3>
+                        <p style="padding-bottom: 21px;">Fique por dentro das tendências com o nosso canal!</p>
+                        <div class="read-more link-style-5">
+                            <a href="https://www.youtube.com/@sctapetes" target="_blank" class="readmore">Conheça agora!</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+         <!-- Footer -->
+ <footer id="footer" class="clearfix">
+                <div id="footer-widgets" class="container">
+                    <div class="row">
+                        <div class="col-lg-5 col-md-8">
+                            <div class="widget">
+                                <div class="logo-footer">
+                                    <a href="" rel="home" class="main-logo">
+                                        <!-- <img src="https://www.tapetessaocarlos.com.br/wp-content/uploads/2024/08/4ce9f708-8784-4213-a3a7-2ce94a4aef35.png" alt="images"> -->
+                                        <img src="https://www.tapetessaocarlos.com.br/wp-content/uploads/2025/01/TSC_LOGO_BYPedroFranco-06.png" alt="images">
+                                    </a>
+                                </div>
+                                <h5 class="text-color-4">Seja para o ambiente familiar ou uma corporação, a Tapetes São Carlos busca desenvolver produtos duráveis e de qualidade insuperável. </h5>
+                                <!-- <h4 class="text-color-1">Receba <span class="text-color-3"> novidades </span> em primeira mão.</h4> -->
+                                <div class="widget-form">
+                                <div role="main" id="forms-newsletter-site-institucional-rodape-17090188656a5794e335"></div><script type="text/javascript" src="https://d335luupugsy2.cloudfront.net/js/rdstation-forms/stable/rdstation-forms.min.js"></script><script type="text/javascript"> new RDStationForms('forms-newsletter-site-institucional-rodape-17090188656a5794e335', 'UA-126025847-4').createForm();</script>
+                                    <!-- <form action="#" id="subscribe-forsm" class="form-subscribe-footer">
+                                        <div id="subscribe-content" class="footer_input-footer">
+                                            <input type="Email" id="subscribe-email" class="tb-my-input letter-spacing" placeholder="Coloque seu e-mail..." required>
+                                            <button type="submit" id="subscribe-button" class="button">
+                                                IR
+                                            </button>
+                                        </div>
+                                    </form> -->
+                                </div>
+                            </div>                              
+                        </div>
+                        <div class="col-lg-4 col-md-7">
+                            <div class="footer-widgets-nav-menu">
+                                <div class="menu-1">
+                                    <h3 class="widget-title-link-wrap text-color-1">Mapa do site</h3>
+                                    <ul class="link-wrap">
+                                        <li><a href="https://www.tapetessaocarlos.com.br/empresa">Empresa</a></li>
+                                        <li><a href="https://www.tapetessaocarlos.com.br/onde-comprar" target="_blank">Onde Comprar</a></li>
+                                        <li><a href="https://www.tapetessaocarlos.com.br/perguntas-frequentes">Informações</a></li>
+                                        
+                                    </ul>
+                                    <ul class="link-wrap ">
+                                        <li><a href="https://www.tapetessaocarlos.com.br/lojistas">Lojistas</a></li>
+                                        <li><a href="https://tapetessaocarlos.com.br/blog" target="_blank">Blog</a></li>
+                                        <li><a href="https://www.tapetessaocarlos.com.br/contato">Contato</a></li>
+                                        
+                                    </ul>
+                                </div>                    
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-5">
+                            <div class="menu-2">
+                                <h3 class="widget-title-link-wrap text-color-1">Entre em contato</h3>
+                                <ul class="widget-list-contact">
+                                    <li class="meta-address text-color-4">
+                                        Rua Miguel Giometti, 340 - São Carlos/SP
+                                    </li>
+                                    <li class="contact-style link-style-4"><a href="mailto:sac@tapetessaocarlos.com.br" class="meta-mail">sac@tapetessaocarlos.com.br</a>
+                                    </li>
+                                    <li class="contact-style link-style-4"><a href="tel:(16) 3362-4000" class="meta-phone">(16) 3362-4000</a></li>
+                                    <li>        
+                                        <a href="https://www.facebook.com/TapetesSaoCarlos/"><i class="fab fa-facebook-f"></i></a>
+                                        <a href="https://www.instagram.com/tapetessaocarlos/"><i class="fab fa-instagram"></i></a>
+                                        <a href="https://www.youtube.com/user/sctapetes"><i class="fab fa-youtube"></i></a>
+                                        <a href="https://www.linkedin.com/company/tapetes-s%C3%A3o-carlos/"><i class="fab fa-linkedin"></i></a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>               
+            </footer><!-- /#footer -->
+            
+            <div class="widget-social-footer">
+                <div class="container">               
+                    <h3>Tapetes São Carlos LTDA. Todos os direitos reservados. Acesse nossa <a href="https://www.tapetessaocarlos.com.br/politica-de-trocas-e-devolucoes/" class="text-color-3">Política de Trocas</a> e nossa <a href="https://www.tapetessaocarlos.com.br/politica-de-privacidade/" class="text-color-3">Política de Privacidade</a>.</h3>                               
+                </div>
+            </div>
+    
+            </div>
+            <!-- /#page -->
+        </div>
+        
+        <a id="scroll-top"></a>			
+			<div class="wrapper">
+    			<a href="#inicio" id="modalclick"> </a>
+			</div>
+			
+			
+        <!-- Javascript -->
+<script src="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/js/jquery.min.js"></script>
+<script src="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/js/countto.js"></script>
+<script src="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/js/wow.min.js"></script>
+<script src="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/js/main.js"></script>
+<script src="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/js/shortcodes.js"></script>
+<script src="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/js/jquery.easing.js"></script>
+<script src="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/js/jquery.fancybox.js"></script>
+
+<script src="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/js/plugin.js"></script>
+<!-- Swiper slide -->
+<script src="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/js/swiper-bundle.min.js"></script>
+<script src="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/js/swiper.js"></script>
+
+<!-- <script src="https://www.tapetessaocarlos.com.br/wp-content/themes/tsc/assets/js/lightbox2/js/lightbox-plus-jquery.min.js"></script> -->			
+			
+			<!--
+			<div id="inicio" class="modal">
+    			<div class="modal__content">
+                  	<img src="https://www.tapetessaocarlos.com.br/wp-content/uploads/2025/03/WhatsApp-Image-2025-03-21-at-08.42.00-e1743101093927.jpeg" class="img-fluid" alt="Responsive image">
+					
+        				<a href="#" class="modal__close">&times;</a>
+    			</div>
+			</div>
+            -->
+
+
+
+
+<script>
+document.getElementById("modalclick").click();
+</script>
+			
+
+
+<script id="" text="" charset="" type="text/javascript" src="https://d335luupugsy2.cloudfront.net/js/loader-scripts/3e893ed6-4367-4372-976d-804609bf3988-loader.js"></script></body></html>

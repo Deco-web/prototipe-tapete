@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c7d0c2" />
+      <stop offset="1" stop-color="#6f8a5e" />
+    </linearGradient>
+    <pattern id="weave" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="16" height="16" fill="transparent" />
+      <line x1="0" y1="0" x2="0" y2="16" stroke="#ffffff" stroke-opacity="0.08" stroke-width="6" />
+      <line x1="8" y1="0" x2="8" y2="16" stroke="#000000" stroke-opacity="0.06" stroke-width="6" />
+    </pattern>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.75">
+      <stop offset="0.6" stop-color="#000000" stop-opacity="0" />
+      <stop offset="1" stop-color="#000000" stop-opacity="0.22" />
+    </radialGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)" />
+  <rect width="400" height="500" fill="url(#weave)" />
+  <rect width="400" height="500" fill="url(#vignette)" />
+  <rect x="24" y="24" width="352" height="452" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1.5" />
+</svg>
