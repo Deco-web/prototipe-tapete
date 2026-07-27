@@ -161,7 +161,10 @@ export function SiteHeader() {
               Contato
             </Link>
             <div className="my-2 h-px bg-white/10" />
-            <div className="flex items-center justify-between px-3 py-2">
+            <div
+              className="flex items-center justify-between px-3 py-2"
+              onClick={() => setMobileOpen(false)}
+            >
               <AccountIndicator />
               <CartIndicator />
             </div>
