@@ -3,14 +3,14 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import { collections } from "@/data/products";
+import type { Collection } from "@/lib/catalog/types";
 import { Container } from "@/components/ui/container";
 import { CartIndicator } from "@/components/site/cart-indicator";
 import { AccountIndicator } from "@/components/site/account-indicator";
 import { SearchPanel } from "@/components/site/search-panel";
 import { SearchIcon } from "@/components/ui/search-icon";
 
-export function SiteHeader() {
+export function SiteHeader({ collections }: { collections: Collection[] }) {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
 

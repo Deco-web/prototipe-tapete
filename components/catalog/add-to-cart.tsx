@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
+import { toast } from "sonner";
 import type { Product } from "@/lib/catalog/types";
 import { formatPriceCents } from "@/lib/pricing";
 import { useCartStore } from "@/lib/cart/store";
@@ -37,7 +38,7 @@ export function AddToCart({ product }: { product: Product }) {
       color: variant.color,
       priceCents: variant.priceCents,
       weightKg: variant.weightKg,
-      image: product.image.src,
+      image: product.imageUrl,
     };
   }
 
@@ -47,6 +48,9 @@ export function AddToCart({ product }: { product: Product }) {
     addItem(item, qty);
     setJustAdded(true);
     setTimeout(() => setJustAdded(false), 1800);
+    toast.success(`${product.name} adicionado ao carrinho`, {
+      description: `${item.color} · ${item.size} · ${qty} ${qty === 1 ? "unidade" : "unidades"}`,
+    });
   }
 
   function handleBuyNow() {

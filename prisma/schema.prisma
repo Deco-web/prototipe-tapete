@@ -1,0 +1,149 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum UserRole {
+  CUSTOMER
+  ADMIN
+}
+
+model User {
+  id           String   @id @default(cuid())
+  name         String
+  email        String   @unique
+  passwordHash String
+  role         UserRole @default(CUSTOMER)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  orders    Order[]
+  pageEdits PageContent[] @relation("PageEditor")
+}
+
+model Collection {
+  slug        String   @id
+  name        String
+  tagline     String
+  description String
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  products Product[]
+}
+
+model Product {
+  id               String   @id @default(cuid())
+  slug             String   @unique
+  name             String
+  collectionSlug   String
+  collection       Collection @relation(fields: [collectionSlug], references: [slug])
+  designer         String?
+  shortDescription String
+  description      String
+  imageUrl         String
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  variants   ProductVariant[]
+  orderItems OrderItem[]
+
+  @@index([collectionSlug])
+}
+
+model ProductVariant {
+  id         String   @id @default(cuid())
+  productId  String
+  product    Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+  size       String
+  color      String
+  priceCents Int
+  stockQty   Int
+  weightKg   Float
+  widthCm    Int
+  heightCm   Int
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  orderItems OrderItem[]
+
+  @@index([productId])
+}
+
+enum OrderStatus {
+  RECEIVED
+  PAYMENT_APPROVED
+  SEPARATING
+  SHIPPED
+  DELIVERED
+  CANCELED
+  REFUNDED
+}
+
+model Order {
+  id            String      @id @default(cuid())
+  orderNumber   String      @unique
+  userId        String
+  user          User        @relation(fields: [userId], references: [id])
+  status        OrderStatus @default(RECEIVED)
+  paymentMethod String
+  paymentStatus String
+  subtotalCents Int
+  shippingCents Int
+  totalCents    Int
+  shippingLabel String
+  addressCep    String
+  addressRua    String
+  addressNumero String
+  addressCidade String
+  addressEstado String
+  createdAt     DateTime    @default(now())
+  updatedAt     DateTime    @updatedAt
+
+  items        OrderItem[]
+  statusEvents OrderStatusEvent[]
+
+  @@index([userId])
+}
+
+model OrderItem {
+  id                  String          @id @default(cuid())
+  orderId             String
+  order               Order           @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  productId           String?
+  product             Product?        @relation(fields: [productId], references: [id], onDelete: SetNull)
+  variantId           String?
+  variant             ProductVariant? @relation(fields: [variantId], references: [id], onDelete: SetNull)
+  productNameSnapshot String
+  sizeSnapshot        String
+  colorSnapshot       String
+  priceCentsSnapshot  Int
+  weightKgSnapshot    Float
+  imageUrlSnapshot    String
+  qty                 Int
+
+  @@index([orderId])
+}
+
+model OrderStatusEvent {
+  id              String      @id @default(cuid())
+  orderId         String
+  order           Order       @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  status          OrderStatus
+  note            String?
+  createdByUserId String?
+  createdAt       DateTime    @default(now())
+
+  @@index([orderId])
+}
+
+model PageContent {
+  key         String   @id
+  data        Json
+  updatedAt   DateTime @updatedAt
+  updatedById String?
+  updatedBy   User?    @relation("PageEditor", fields: [updatedById], references: [id])
+}

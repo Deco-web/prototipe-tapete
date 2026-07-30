@@ -1,6 +1,40 @@
-import type { Collection, Product, ProductVariant } from "@/lib/catalog/types";
+// Catálogo original do protótipo (Fase 1). Não é mais importado em runtime
+// pelo app — só serve de fonte para `prisma/seed.ts` popular o banco.
+// Os tipos aqui são propositalmente independentes de lib/catalog/types
+// (que descreve o formato vindo do Prisma), já que este arquivo representa
+// os dados "crus" de antes de existir banco.
 
-export const collections: Collection[] = [
+export interface SeedCollection {
+  slug: string;
+  name: string;
+  tagline: string;
+  description: string;
+}
+
+export interface SeedProductVariant {
+  id: string;
+  size: string;
+  color: string;
+  priceCents: number;
+  stockQty: number;
+  weightKg: number;
+  widthCm: number;
+  heightCm: number;
+}
+
+export interface SeedProduct {
+  id: string;
+  slug: string;
+  name: string;
+  collection: string;
+  designer?: string;
+  shortDescription: string;
+  description: string;
+  image: { src: string; remote: boolean };
+  variants: SeedProductVariant[];
+}
+
+export const collections: SeedCollection[] = [
   {
     slug: "basico",
     name: "Básico",
@@ -90,8 +124,8 @@ function buildVariants(
   basePriceCents: number,
   colors: string[],
   stockByIndex: number[] = [12, 6, 3],
-): ProductVariant[] {
-  const variants: ProductVariant[] = [];
+): SeedProductVariant[] {
+  const variants: SeedProductVariant[] = [];
   colors.forEach((color, colorIdx) => {
     SIZE_STEPS.forEach((step, sizeIdx) => {
       variants.push({
@@ -116,7 +150,7 @@ const remote = (path: string) => ({
 
 const local = (path: string) => ({ src: path, remote: false as const });
 
-export const products: Product[] = [
+export const products: SeedProduct[] = [
   // --- Design / Design Signature: imagens reais das coleções atuais ---
   {
     id: "colorfull",

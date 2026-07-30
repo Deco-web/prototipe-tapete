@@ -1,45 +1,54 @@
-import { collections, products } from "@/data/products";
-import type { CollectionSlug } from "./types";
+import { prisma } from "@/lib/db/prisma";
+import type { CollectionSlug, Product } from "./types";
 
 export * from "./types";
+export * from "./pure";
 
-export function getCollections() {
-  return collections;
+export async function getCollections() {
+  return prisma.collection.findMany({ orderBy: { name: "asc" } });
 }
 
-export function getCollectionBySlug(slug: string) {
-  return collections.find((c) => c.slug === slug);
+export async function getCollectionBySlug(slug: string) {
+  return prisma.collection.findUnique({ where: { slug } });
 }
 
-export function getProducts() {
+export async function getProducts(): Promise<Product[]> {
+  const products = await prisma.product.findMany({
+    include: { variants: true },
+    orderBy: { createdAt: "asc" },
+  });
   return products;
 }
 
-export function getProductsByCollection(slug: CollectionSlug | string) {
-  return products.filter((p) => p.collection === slug);
+export async function getProductsByCollection(slug: CollectionSlug | string): Promise<Product[]> {
+  const products = await prisma.product.findMany({
+    where: { collectionSlug: slug },
+    include: { variants: true },
+    orderBy: { createdAt: "asc" },
+  });
+  return products;
 }
 
-export function getProductBySlug(slug: string) {
-  return products.find((p) => p.slug === slug);
+export async function getProductBySlug(slug: string): Promise<Product | null> {
+  return prisma.product.findUnique({
+    where: { slug },
+    include: { variants: true },
+  });
 }
 
-export function getFeaturedProducts(count = 5) {
-  return products.slice(0, count);
-}
-
-export function getVariant(productSlug: string, variantId: string) {
-  const product = getProductBySlug(productSlug);
-  return product?.variants.find((v) => v.id === variantId);
-}
-
-export function getStartingPriceCents(product: { variants: { priceCents: number }[] }) {
-  return Math.min(...product.variants.map((v) => v.priceCents));
+export async function getFeaturedProducts(count = 5): Promise<Product[]> {
+  const products = await prisma.product.findMany({
+    take: count,
+    include: { variants: true },
+    orderBy: { createdAt: "asc" },
+  });
+  return products;
 }
 
 function normalize(str: string) {
   return str
     .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/\p{Diacritic}/gu, "")
     .toLowerCase();
 }
 
@@ -48,16 +57,17 @@ function normalize(str: string) {
  * (cada tapete de uma "família" tem cores com nomes próprios, ex:
  * "Trama Amarelo Mel" — a busca precisa achar isso por qualquer termo).
  */
-export function searchProducts(query: string) {
+export async function searchProducts(query: string): Promise<Product[]> {
   const terms = normalize(query).split(/\s+/).filter(Boolean);
   if (terms.length === 0) return [];
 
+  const [products, collections] = await Promise.all([getProducts(), getCollections()]);
+  const collectionNameBySlug = new Map(collections.map((c) => [c.slug, c.name]));
+
   return products.filter((p) => {
-    const collection = getCollectionBySlug(p.collection);
+    const collectionName = collectionNameBySlug.get(p.collectionSlug) ?? "";
     const haystack = normalize(
-      [p.name, collection?.name ?? "", p.designer ?? "", ...p.variants.map((v) => v.color)].join(
-        " ",
-      ),
+      [p.name, collectionName, p.designer ?? "", ...p.variants.map((v) => v.color)].join(" "),
     );
     return terms.every((term) => haystack.includes(term));
   });

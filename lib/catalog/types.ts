@@ -1,17 +1,7 @@
-export type CollectionSlug =
-  | "basico"
-  | "bem-estar"
-  | "casa"
-  | "corporativo"
-  | "design"
-  | "design-signature"
-  | "eco"
-  | "outdoor"
-  | "personalizada"
-  | "carpetes";
+export type CollectionSlug = string;
 
 export interface Collection {
-  slug: CollectionSlug;
+  slug: string;
   name: string;
   tagline: string;
   description: string;
@@ -32,13 +22,10 @@ export interface Product {
   id: string;
   slug: string;
   name: string;
-  collection: CollectionSlug;
-  designer?: string;
+  collectionSlug: string;
+  designer?: string | null;
   shortDescription: string;
   description: string;
-  image: {
-    src: string;
-    remote: boolean;
-  };
+  imageUrl: string;
   variants: ProductVariant[];
 }

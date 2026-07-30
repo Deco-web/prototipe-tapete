@@ -8,8 +8,9 @@ import {
   getProductsByCollection,
 } from "@/lib/catalog";
 
-export function generateStaticParams() {
-  return getCollections().map((c) => ({ colecao: c.slug }));
+export async function generateStaticParams() {
+  const collections = await getCollections();
+  return collections.map((c) => ({ colecao: c.slug }));
 }
 
 export default async function CollectionPage({
@@ -18,19 +19,22 @@ export default async function CollectionPage({
   params: Promise<{ colecao: string }>;
 }) {
   const { colecao } = await params;
-  const collection = getCollectionBySlug(colecao);
+  const collection = await getCollectionBySlug(colecao);
 
   if (!collection) {
     notFound();
   }
 
-  const products = getProductsByCollection(collection.slug);
+  const [products, collections] = await Promise.all([
+    getProductsByCollection(collection.slug),
+    getCollections(),
+  ]);
 
   return (
     <div className="py-14 sm:py-20">
       <Container>
         <div className="flex flex-wrap gap-2 text-sm text-ink/50">
-          {getCollections().map((c) => (
+          {collections.map((c) => (
             <Link
               key={c.slug}
               href={`/colecoes/${c.slug}`}

@@ -9,6 +9,10 @@ const nextConfig: NextConfig = {
         hostname: "www.tapetessaocarlos.com.br",
         pathname: "/wp-content/uploads/**",
       },
+      {
+        protocol: "https",
+        hostname: "*.public.blob.vercel-storage.com",
+      },
     ],
   },
 };

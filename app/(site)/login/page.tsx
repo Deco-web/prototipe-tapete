@@ -31,7 +31,7 @@ function LoginForm() {
     setLoading(false);
 
     if (result?.error) {
-      setError("Não foi possível entrar. Verifique e-mail e senha (mínimo 4 caracteres).");
+      setError("Não foi possível entrar. Verifique seu e-mail e senha.");
       return;
     }
 

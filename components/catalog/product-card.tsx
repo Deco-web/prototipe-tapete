@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Product } from "@/lib/catalog/types";
-import { getStartingPriceCents } from "@/lib/catalog";
+import { getStartingPriceCents } from "@/lib/catalog/pure";
 import { formatPriceCents } from "@/lib/pricing";
 
 export function ProductCard({ product }: { product: Product }) {
@@ -11,7 +11,7 @@ export function ProductCard({ product }: { product: Product }) {
     <Link href={`/produto/${product.slug}`} className="group block">
       <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-charcoal/5">
         <Image
-          src={product.image.src}
+          src={product.imageUrl}
           alt={product.name}
           fill
           sizes="(max-width: 768px) 50vw, 25vw"

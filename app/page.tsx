@@ -4,17 +4,21 @@ import { Container } from "@/components/ui/container";
 import { ButtonLink } from "@/components/ui/button";
 import { ProductGrid } from "@/components/catalog/product-grid";
 import { getCollections, getFeaturedProducts } from "@/lib/catalog";
+import { getPageContent } from "@/lib/content";
 
-export default function Home() {
-  const featured = getFeaturedProducts(4);
-  const collections = getCollections();
+export default async function Home() {
+  const [featured, collections, content] = await Promise.all([
+    getFeaturedProducts(4),
+    getCollections(),
+    getPageContent("home"),
+  ]);
 
   return (
     <div>
       <section className="relative flex h-[85vh] min-h-[560px] items-end overflow-hidden bg-charcoal text-white">
         <Image
-          src="https://www.tapetessaocarlos.com.br/wp-content/uploads/2025/08/Dali_1516_Marine_Amb2.jpg"
-          alt="Tapete Dali em ambiente de sala"
+          src={content.heroImageUrl}
+          alt="Tapete em ambiente de sala"
           fill
           priority
           className="object-cover opacity-70"
@@ -22,15 +26,12 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/60 to-charcoal/10" />
         <Container className="relative pb-16 pt-32 sm:pb-24">
           <p className="text-sm uppercase tracking-[0.3em] text-white/90 [text-shadow:0_1px_8px_rgba(0,0,0,0.5)]">
-            Desde 1951 · 74 anos de tecelagem
+            {content.heroEyebrow}
           </p>
           <h1 className="mt-4 max-w-2xl font-display text-4xl leading-tight sm:text-6xl">
-            Tapetes e carpetes para viver, não só para decorar.
+            {content.heroTitle}
           </h1>
-          <p className="mt-6 max-w-md text-white/70">
-            Compre online direto da tecelagem mais antiga e grandiosa do
-            Brasil, com o mesmo padrão que equipa lojas e projetos pelo país.
-          </p>
+          <p className="mt-6 max-w-md text-white/70">{content.heroSubtitle}</p>
           <div className="mt-8 flex flex-wrap gap-4">
             <ButtonLink href="/colecoes/design-signature">Ver Design Signature</ButtonLink>
             <ButtonLink href="/colecoes/basico" variant="outline-light">
@@ -63,7 +64,7 @@ export default function Home() {
         <Container className="grid gap-10 lg:grid-cols-2 lg:gap-16">
           <div className="relative aspect-video overflow-hidden rounded-2xl lg:aspect-auto">
             <Image
-              src="https://www.tapetessaocarlos.com.br/wp-content/uploads/2026/02/Rede_0405_Mostarda-Queimada_Amb-copiar.jpg"
+              src={content.aboutImageUrl}
               alt="Tecelagem Tapetes São Carlos"
               fill
               className="object-cover"
@@ -71,21 +72,11 @@ export default function Home() {
           </div>
           <div className="flex flex-col justify-center">
             <p className="text-sm uppercase tracking-widest text-brand-green-light">
-              Pioneirismo desde sempre
+              {content.aboutEyebrow}
             </p>
-            <h2 className="mt-3 font-display text-3xl sm:text-4xl">
-              Sobre a empresa
-            </h2>
-            <p className="mt-6 text-white/70">
-              Há 74 anos, tecemos mais que fios. Tecemos histórias, vidas e
-              sonhos. Somos tradição, mas sempre pulsamos com a vitalidade de
-              quem carrega a alma jovem.
-            </p>
-            <p className="mt-4 text-white/70">
-              Três gerações entrelaçadas em um único propósito: entregar o
-              melhor que o mundo dos teares pode oferecer. Não apenas
-              pioneiros, mas visionários.
-            </p>
+            <h2 className="mt-3 font-display text-3xl sm:text-4xl">{content.aboutTitle}</h2>
+            <p className="mt-6 text-white/70">{content.aboutParagraph1}</p>
+            <p className="mt-4 text-white/70">{content.aboutParagraph2}</p>
             <ButtonLink href="/empresa" variant="outline-light" className="mt-8 w-fit">
               Saiba mais
             </ButtonLink>

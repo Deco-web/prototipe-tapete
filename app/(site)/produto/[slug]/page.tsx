@@ -5,8 +5,9 @@ import { Container } from "@/components/ui/container";
 import { AddToCart } from "@/components/catalog/add-to-cart";
 import { getCollectionBySlug, getProductBySlug, getProducts } from "@/lib/catalog";
 
-export function generateStaticParams() {
-  return getProducts().map((p) => ({ slug: p.slug }));
+export async function generateStaticParams() {
+  const products = await getProducts();
+  return products.map((p) => ({ slug: p.slug }));
 }
 
 export default async function ProductPage({
@@ -15,13 +16,13 @@ export default async function ProductPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const product = getProductBySlug(slug);
+  const product = await getProductBySlug(slug);
 
   if (!product) {
     notFound();
   }
 
-  const collection = getCollectionBySlug(product.collection);
+  const collection = await getCollectionBySlug(product.collectionSlug);
 
   return (
     <div className="py-10 sm:py-16">
@@ -31,7 +32,7 @@ export default async function ProductPage({
             Home
           </Link>
           <span className="mx-2">/</span>
-          <Link href={`/colecoes/${product.collection}`} className="hover:text-brand-green">
+          <Link href={`/colecoes/${product.collectionSlug}`} className="hover:text-brand-green">
             {collection?.name}
           </Link>
           <span className="mx-2">/</span>
@@ -41,7 +42,7 @@ export default async function ProductPage({
         <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
           <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-charcoal/5">
             <Image
-              src={product.image.src}
+              src={product.imageUrl}
               alt={product.name}
               fill
               priority

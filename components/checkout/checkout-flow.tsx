@@ -8,6 +8,7 @@ import { formatPriceCents } from "@/lib/pricing";
 import { calculateShipping, type ShippingOption } from "@/lib/shipping";
 import { processPayment, type PaymentMethod } from "@/lib/payments";
 import { useHydrated } from "@/lib/utils/use-hydrated";
+import { createOrder } from "@/app/(site)/checkout/actions";
 
 type Step = "endereco" | "frete" | "pagamento" | "confirmacao";
 
@@ -39,8 +40,9 @@ export function CheckoutFlow({ userName }: { userName: string }) {
   const [shippingId, setShippingId] = useState<string | null>(null);
   const [method, setMethod] = useState<PaymentMethod>("pix");
   const [processing, setProcessing] = useState(false);
-  const [orderId] = useState(() => `TSC-${Date.now().toString(36).toUpperCase()}`);
+  const [orderNumber, setOrderNumber] = useState<string | null>(null);
   const [paymentStatus, setPaymentStatus] = useState<"approved" | "pending" | null>(null);
+  const [orderError, setOrderError] = useState<string | null>(null);
   const [confirmedTotals, setConfirmedTotals] = useState<{
     subtotalCents: number;
     shippingCents: number;
@@ -66,21 +68,41 @@ export function CheckoutFlow({ userName }: { userName: string }) {
 
   async function handlePayment(e: React.FormEvent) {
     e.preventDefault();
+    if (!shipping) return;
     setProcessing(true);
+    setOrderError(null);
+
+    const tempOrderId = `TEMP-${Date.now().toString(36).toUpperCase()}`;
     const result = await processPayment({
       method,
       amountCents: grandTotal,
-      orderId,
+      orderId: tempOrderId,
     });
-    setPaymentStatus(result.status);
-    setConfirmedTotals({
-      subtotalCents: totalCents,
-      shippingCents: shipping?.priceCents ?? 0,
-      totalCents: grandTotal,
-    });
-    setProcessing(false);
-    setStep("confirmacao");
-    clear();
+
+    try {
+      const order = await createOrder({
+        items: items.map((i) => ({ variantId: i.variantId, qty: i.qty })),
+        address,
+        shippingId: shipping.id,
+        paymentMethod: method,
+        paymentStatus: result.status,
+        paymentReference: result.reference,
+      });
+
+      setOrderNumber(order.orderNumber);
+      setPaymentStatus(result.status);
+      setConfirmedTotals({
+        subtotalCents: totalCents,
+        shippingCents: shipping.priceCents,
+        totalCents: grandTotal,
+      });
+      setStep("confirmacao");
+      clear();
+    } catch (error) {
+      setOrderError(error instanceof Error ? error.message : "Não foi possível finalizar o pedido.");
+    } finally {
+      setProcessing(false);
+    }
   }
 
   if (!hydrated) {
@@ -264,6 +286,8 @@ export function CheckoutFlow({ userName }: { userName: string }) {
                 </div>
               )}
 
+              {orderError && <p className="text-sm text-red-600">{orderError}</p>}
+
               <Button type="submit" disabled={processing} className="w-fit">
                 {processing ? "Processando…" : "Finalizar pedido"}
               </Button>
@@ -275,7 +299,7 @@ export function CheckoutFlow({ userName }: { userName: string }) {
               <h2 className="font-display text-2xl text-brand-green">
                 {paymentStatus === "pending" ? "Pedido recebido" : "Pagamento aprovado"}
               </h2>
-              <p className="mt-2 text-sm text-ink/60">Pedido {orderId}</p>
+              <p className="mt-2 text-sm text-ink/60">Pedido {orderNumber}</p>
               <p className="mt-4 text-ink/70">
                 {paymentStatus === "pending"
                   ? "Assim que o pagamento for confirmado, enviaremos a atualização por e-mail."

@@ -1,9 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
-import { collections } from "@/data/products";
+import type { Collection } from "@/lib/catalog/types";
 import { Container } from "@/components/ui/container";
 
-export function SiteFooter() {
+export function SiteFooter({ collections }: { collections: Collection[] }) {
   return (
     <footer className="bg-charcoal text-white/90">
       <Container className="grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-4">
